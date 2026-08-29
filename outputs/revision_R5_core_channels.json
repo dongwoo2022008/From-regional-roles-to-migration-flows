@@ -1,0 +1,62 @@
+{
+ "top5": {
+  "signs": 11,
+  "SUP→ESC": 2.56,
+  "ESC→LAND": 13.45,
+  "all": {
+   "SUP→ANC": 4.23,
+   "SUP→OUT": -2.71,
+   "SUP→ESC": 2.56,
+   "SUP→LAND": 2.79,
+   "SUP→HTR": 7.96,
+   "ANC→ESC": 9.04,
+   "ANC→LAND": 4.87,
+   "ANC→HTR": 8.54,
+   "OUT→ESC": -5.4,
+   "OUT→LAND": 16.73,
+   "OUT→HTR": 10.66,
+   "ESC→LAND": 13.45,
+   "ESC→HTR": 4.94
+  }
+ },
+ "top10": {
+  "signs": 11,
+  "SUP→ESC": 0.47,
+  "ESC→LAND": 13.82,
+  "all": {
+   "SUP→ANC": 4.23,
+   "SUP→OUT": -2.45,
+   "SUP→ESC": 0.47,
+   "SUP→LAND": 2.68,
+   "SUP→HTR": 7.96,
+   "ANC→ESC": 7.19,
+   "ANC→LAND": 4.15,
+   "ANC→HTR": 8.54,
+   "OUT→ESC": -4.17,
+   "OUT→LAND": 15.15,
+   "OUT→HTR": 10.49,
+   "ESC→LAND": 13.82,
+   "ESC→HTR": 5.24
+  }
+ },
+ "top25": {
+  "signs": 11,
+  "SUP→ESC": 0.12,
+  "ESC→LAND": 11.74,
+  "all": {
+   "SUP→ANC": 5.0,
+   "SUP→OUT": -2.21,
+   "SUP→ESC": 0.12,
+   "SUP→LAND": 4.04,
+   "SUP→HTR": 7.96,
+   "ANC→ESC": 5.68,
+   "ANC→LAND": 4.58,
+   "ANC→HTR": 8.06,
+   "OUT→ESC": -4.6,
+   "OUT→LAND": 15.3,
+   "OUT→HTR": 9.05,
+   "ESC→LAND": 11.74,
+   "ESC→HTR": 4.37
+  }
+ }
+}

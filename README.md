@@ -33,6 +33,20 @@ code/make_figure5_combined.py  code/make_figure5.py  code/make_figure_s1.py
 
 Intermediate binary caches (`.npz`), manuscript figure files, and the large derived tables (`role_flow_long_static.csv`, `roles_annual_modal.csv`, calibrated `memberships.csv`) are not tracked; all are regenerated deterministically by the pipeline above (fixed seed), and the membership probabilities are produced by the companion study's measurement pipeline.
 
+### Revision analyses (first-round peer review)
+
+Added at the journal's first review round; same seed and permutation count as the main analysis, and explicitly labelled "added during peer review" in the manuscript:
+
+```
+code/revision_muni_build.py     # raw files → pooled municipality-level OD matrices (8×229×229; flow-conservation assert)
+code/revision_analyses.py       # R4 structure-constrained permutations · R5 hub influence (exclusion, leave-one-out, contribution shares) · FL4 four-level aggregation
+code/revision_map_build.py      # dissolves public administrative-dong boundaries to the 229-municipality panel (identical crosswalk; 229/229 one-to-one match asserted)
+code/make_figure_map.py         # manuscript Figure 2: study area and six-role choropleth
+code/revision_example_city.py   # illustrative role-specific exchange balances for one municipality (Discussion §5.2)
+```
+
+Numerical results: `outputs/revision_analyses_result.json`, `outputs/revision_R5_core_channels.json`, `outputs/revision_example_city.json`. Boundary data are fetched at build time from public sources and are not redistributed here: administrative-dong boundaries from [vuski/admdongkor](https://github.com/vuski/admdongkor) (ver20250101, derived from Korean public administrative boundary data) and [Natural Earth](https://www.naturalearthdata.com/) 1:50m admin-0 countries (public domain) for the location inset.
+
 ## Data availability
 
 The underlying municipality-level records of the Internal Migration Statistics are supplied by Statistics Korea under restricted-access conditions and cannot be redistributed; aggregated origin–destination flows are publicly available from Statistics Korea (KOSIS, https://kosis.kr). The header of `code/build_role_flow_tensor.py` documents the exact extraction and processing path (raw file layout, harmonisation, exclusion rules) so that qualified researchers can regenerate the analytical dataset from the original source and reproduce the reported analyses.

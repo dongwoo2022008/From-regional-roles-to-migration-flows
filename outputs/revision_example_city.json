@@ -1,0 +1,30 @@
+{
+ "city": 43110,
+ "role": "ANC",
+ "exchange": {
+  "SUP": {
+   "E_into_city": 7.1,
+   "gross": 182788
+  },
+  "ANC": {
+   "E_into_city": 8.4,
+   "gross": 363734
+  },
+  "OUT": {
+   "E_into_city": 6.1,
+   "gross": 514888
+  },
+  "ESC": {
+   "E_into_city": -7.5,
+   "gross": 147627
+  },
+  "LAND": {
+   "E_into_city": 0.5,
+   "gross": 415593
+  },
+  "HTR": {
+   "E_into_city": -12.9,
+   "gross": 166545
+  }
+ }
+}

@@ -1,0 +1,239 @@
+{
+  "baseline": {
+    "signmatch": 11
+  },
+  "R4_constrained_permutation": {
+    "volume_terciles": {
+      "scheme": "within volume terciles",
+      "strata_sizes": [
+        76,
+        76,
+        77
+      ],
+      "null_mean": 6.23,
+      "null_95": [
+        3,
+        10
+      ],
+      "p_one_sided": 0.012
+    },
+    "metro_status": {
+      "scheme": "within metropolitan status",
+      "strata_sizes": [
+        153,
+        76
+      ],
+      "null_mean": 5.97,
+      "null_95": [
+        3,
+        9
+      ],
+      "p_one_sided": 0.002
+    },
+    "capital_region": {
+      "scheme": "within capital region / rest",
+      "strata_sizes": [
+        163,
+        66
+      ],
+      "null_mean": 7.13,
+      "null_95": [
+        3,
+        11
+      ],
+      "p_one_sided": 0.052
+    }
+  },
+  "R5_influence": {
+    "exclusion": {
+      "top5_excluded": {
+        "signmatch": 11,
+        "excluded_codes": [
+          41110,
+          41460,
+          41130,
+          41280,
+          11680
+        ],
+        "flipped": []
+      },
+      "top10_excluded": {
+        "signmatch": 11,
+        "excluded_codes": [
+          41110,
+          41460,
+          41130,
+          41280,
+          11680,
+          11710,
+          41590,
+          11620,
+          41190,
+          11500
+        ],
+        "flipped": []
+      },
+      "top25_excluded": {
+        "signmatch": 11,
+        "excluded_codes": [
+          41110,
+          41460,
+          41130,
+          41280,
+          11680,
+          11710,
+          41590,
+          11620,
+          41190,
+          11500,
+          41360,
+          11650,
+          48110,
+          11350,
+          11590,
+          41270,
+          41170,
+          28237,
+          11560,
+          28260,
+          30170,
+          11290,
+          11440,
+          28200,
+          11740
+        ],
+        "flipped": []
+      }
+    },
+    "leave_one_out": {
+      "min": 11,
+      "max": 11,
+      "n_below_11": 0,
+      "n_at_11": 229,
+      "n_above_11": 0,
+      "munis_changing_count": [],
+      "loo_values_changing": []
+    },
+    "channel_concentration": [
+      {
+        "pair": "SUP→ANC",
+        "gross": 3725233,
+        "top1_share": 0.047,
+        "top5_share": 0.186
+      },
+      {
+        "pair": "SUP→OUT",
+        "gross": 4197386,
+        "top1_share": 0.039,
+        "top5_share": 0.137
+      },
+      {
+        "pair": "SUP→ESC",
+        "gross": 766425,
+        "top1_share": 0.071,
+        "top5_share": 0.234
+      },
+      {
+        "pair": "SUP→LAND",
+        "gross": 1970579,
+        "top1_share": 0.065,
+        "top5_share": 0.196
+      },
+      {
+        "pair": "SUP→HTR",
+        "gross": 485301,
+        "top1_share": 0.093,
+        "top5_share": 0.332
+      },
+      {
+        "pair": "ANC→ESC",
+        "gross": 2225381,
+        "top1_share": 0.072,
+        "top5_share": 0.237
+      },
+      {
+        "pair": "ANC→LAND",
+        "gross": 4498336,
+        "top1_share": 0.079,
+        "top5_share": 0.262
+      },
+      {
+        "pair": "ANC→HTR",
+        "gross": 1315537,
+        "top1_share": 0.124,
+        "top5_share": 0.475
+      },
+      {
+        "pair": "OUT→ESC",
+        "gross": 10898085,
+        "top1_share": 0.057,
+        "top5_share": 0.234
+      },
+      {
+        "pair": "OUT→LAND",
+        "gross": 17293849,
+        "top1_share": 0.054,
+        "top5_share": 0.22
+      },
+      {
+        "pair": "OUT→HTR",
+        "gross": 2574477,
+        "top1_share": 0.077,
+        "top5_share": 0.32
+      },
+      {
+        "pair": "ESC→LAND",
+        "gross": 3578837,
+        "top1_share": 0.094,
+        "top5_share": 0.337
+      },
+      {
+        "pair": "ESC→HTR",
+        "gross": 438315,
+        "top1_share": 0.103,
+        "top5_share": 0.386
+      }
+    ]
+  },
+  "FL4_four_level": {
+    "signmatch": "4/6",
+    "detail": [
+      [
+        "L1→L2",
+        -0.61,
+        false
+      ],
+      [
+        "L1→L3",
+        -2.65,
+        false
+      ],
+      [
+        "L1→L4",
+        13.42,
+        true
+      ],
+      [
+        "L2→L3",
+        2.25,
+        true
+      ],
+      [
+        "L2→L4",
+        3.11,
+        true
+      ],
+      [
+        "L3→L4",
+        12.2,
+        true
+      ]
+    ],
+    "null_mean": 2.94,
+    "null_95": [
+      1,
+      5
+    ],
+    "p_one_sided": 0.324
+  }
+}
