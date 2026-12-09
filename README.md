@@ -49,7 +49,7 @@ Numerical results: `outputs/revision_analyses_result.json`, `outputs/revision_R5
 
 ## Data availability
 
-The underlying municipality-level records of the Internal Migration Statistics are supplied by Statistics Korea under restricted-access conditions and cannot be redistributed; aggregated origin–destination flows are publicly available from Statistics Korea (KOSIS, https://kosis.kr). The header of `code/build_role_flow_tensor.py` documents the exact extraction and processing path (raw file layout, harmonisation, exclusion rules) so that qualified researchers can regenerate the analytical dataset from the original source and reproduce the reported analyses.
+The analysis uses aggregated origin–destination counts of internal migrants by pair of municipalities, year (2006–2025) and age group from the Internal Migration Statistics of Statistics Korea, which are publicly available from the Korean Statistical Information Service (KOSIS, https://kosis.kr). No individual-level records were used. The header of `code/build_role_flow_tensor.py` documents the exact extraction and processing path (raw file layout, harmonisation, exclusion rules) so that researchers can regenerate the analytical dataset from the public source and reproduce the reported analyses.
 
 ## Author
 
